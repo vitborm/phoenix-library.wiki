@@ -53,7 +53,7 @@ _В разделе "О Рубике" заданий A приведены кус�
 **Шаг первый**  
 Не век, а веко. Васёк пошел к окулисту. У кабинета окулиста висело такое:
 
-![](https://github.com/vitborm/phoenix-library/raw/master/sh-2/oculus.gif)
+![](https://github.com/vitborm/phoenix-library/raw/master/sh-1/oculus.gif)
 
 **Шаг второй**  
 Первые буквы каждой строки складываются в фразу "Рубик одиннадцатиклассник".
